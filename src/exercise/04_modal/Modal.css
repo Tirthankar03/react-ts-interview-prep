@@ -1,0 +1,39 @@
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100000000;
+  
+    height: 100vh;
+    padding: 4.8rem 1.2rem;
+    background: var(--bg-opaque);
+    backdrop-filter: blur(12px);
+  
+    overflow-y: scroll;
+  
+    display: flex;
+    justify-content: center;
+  
+    cursor: pointer;
+  }
+
+  .modalCard {
+    width: 100%;
+    max-width: 700px;
+    height: fit-content;
+  
+    border-radius: 1.2rem;
+    overflow: hidden;
+  
+    background: var(--background-light);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  
+    cursor: auto;
+  }
+
+  .modalCardContent {
+    padding: 2.4rem;
+    border-radius: 1.2rem;
+    background: var(--background-light);
+  }
